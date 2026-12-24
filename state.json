@@ -86,8 +86,8 @@
     },
     "codex-bubble-cap": {
       "name": "CODEX 버블 캡",
-      "price": "US$40.00",
-      "sold_out": false,
+      "price": null,
+      "sold_out": true,
       "url": "https://openai.com/ko-KR/supply/product/codex-bubble-cap/"
     },
     "blossom-hat": {
@@ -170,5 +170,5 @@
     "theresetcompany-hoodie",
     "trackside-hat"
   ],
-  "last_run": "2026-12-23T23:21:07.826725+09:00"
+  "last_run": "2026-12-24T23:22:07.372327+09:00"
 }
